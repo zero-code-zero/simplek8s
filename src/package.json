@@ -1,0 +1,9 @@
+{
+    "name": "minikube-app",
+    "version": "1.0.0",
+    "description": "A simple Node.js web app for Minikube",
+    "main": "app.js",
+    "scripts": {
+      "start": "node app.js"
+    }
+}
